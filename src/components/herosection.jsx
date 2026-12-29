@@ -47,11 +47,11 @@ export default function HeroSection({ onNavigate }) {
               <strong>{FIRM_INFO.name}</strong> is a premier Tax, Audit &amp; Advisory firm in Kharda
               providing institutional-grade <strong>Audit Services</strong>, expert guidance as your
               trusted <strong>Tax Consultant</strong> and certified <strong>GST Consultant</strong>,
-              alongside comprehensive corporate <strong>Accounting &amp; Virtual CFO Services</strong>.
+              alongside comprehensive corporate <strong>Accounting Services</strong>.
             </p>
             <p>
               We combine technical statutory precision with practical business understanding to help
-              startups, MSMEs, corporates, NGOs, and NRIs remain compliant and ready for growth.
+              startups, MSMEs, corporates, and NGOs remain compliant and ready for growth.
             </p>
           </div>
 
@@ -77,12 +77,12 @@ export default function HeroSection({ onNavigate }) {
 
           <div className="hero-strip">
             <div className="hero-stat">
-              <strong>9+</strong>
+              <strong>7+</strong>
               <span>Practice Verticals</span>
             </div>
             <div className="hero-stat">
               <strong>100%</strong>
-              <span>Mandatory UDIN Verified</span>
+              <span>Accurate Statutory Compliance</span>
             </div>
             <div className="hero-stat">
               <strong>ICAI</strong>
@@ -96,7 +96,7 @@ export default function HeroSection({ onNavigate }) {
             <h2 className="hero-desk-title">Quick Advisory Access</h2>
             <span className="status-chip">
               <ShieldCheck size={13} aria-hidden="true" />
-              <span>UDIN Active</span>
+              <span>Advisory Active</span>
             </span>
           </div>
 

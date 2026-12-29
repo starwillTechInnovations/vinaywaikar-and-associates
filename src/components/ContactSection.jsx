@@ -327,7 +327,7 @@ export default function ContactSection() {
                   Requirement / Case Summary <span aria-hidden="true">*</span>
                 </label>
                 <span id="contact-msg-hint" className="field-hint">
-                  Mention entity type (Individual, MSME, Pvt Ltd, LLP, NRI, Trust) and timeline.
+                  Mention entity type (Individual, MSME, Pvt Ltd, LLP, Trust) and timeline.
                 </span>
                 <textarea
                   ref={messageRef}

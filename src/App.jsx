@@ -10,7 +10,6 @@ import TaxToolsSection from './components/TaxToolsSection';
 import TaxCalendarSection from './components/TaxCalendarSection';
 import AboutAndWhySection from './components/AboutAndWhySection';
 import WorkflowAndFaqSection from './components/WorkflowAndFaqSection';
-import CareersSection from './components/CareersSection';
 import ContactSection from './components/ContactSection';
 import BookConsultationSection from './components/BookConsultationSection';
 import Footer from './components/Footer';
@@ -22,7 +21,6 @@ const PAGE_TITLES = {
   '/services': `Services | ${FIRM_INFO.name}`,
   '/tax-tools': `Tax Tools & Calculators | ${FIRM_INFO.name}`,
   '/tax-calendar': `Statutory Tax Calendar 2025 | ${FIRM_INFO.name}`,
-  '/careers': `Careers & Articleship | ${FIRM_INFO.name}`,
   '/contact': `Contact Us | ${FIRM_INFO.name}`,
   '/book-consultation': `Book Consultation | ${FIRM_INFO.name}`,
 };
@@ -89,7 +87,7 @@ export default function App() {
             <PageBanner
               eyebrow="About The Practice"
               title="Institutional Rigor, ICAI Ethics & Sector Depth"
-              lead="Bridging statutory complexity and commercial clarity for startups, MSMEs, enterprises, NGOs, and NRIs."
+              lead="Bridging statutory complexity and commercial clarity for startups, MSMEs, enterprises, and NGOs."
             />
             <AboutAndWhySection />
             <IndustriesSection />
@@ -102,7 +100,7 @@ export default function App() {
             <PageBanner
               eyebrow="Practice Verticals"
               title="Comprehensive Chartered Accountancy Services"
-              lead="Nine specialized verticals spanning Direct Taxation, GST Reconciliations, Statutory Audits, Corporate MCA Compliance, NRI Certification, and Virtual CFO Advisory."
+              lead="Seven specialized verticals spanning Direct Taxation, GST Reconciliations, Statutory Audits, Corporate MCA Compliance, and Digital Accounting."
             />
             <PracticeSection
               selectedCategory={selectedServiceCategory}
@@ -131,17 +129,6 @@ export default function App() {
               lead="Monthly, quarterly, and annual statutory deadlines under the Income Tax Act, CGST Act, TDS/TCS rules, and Companies Act (ROC)."
             />
             <TaxCalendarSection />
-          </>
-        )}
-
-        {currentPath === '/careers' && (
-          <>
-            <PageBanner
-              eyebrow="Join Our Team"
-              title="Careers & CA Articleship Trainees"
-              lead="Structured professional training and advisory roles across audit, direct taxation, GST, and corporate governance."
-            />
-            <CareersSection />
           </>
         )}
 

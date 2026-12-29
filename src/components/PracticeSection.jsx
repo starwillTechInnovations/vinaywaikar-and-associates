@@ -4,22 +4,19 @@ import {
   Check,
   FileCheck2,
   FileSpreadsheet,
-  Globe2,
   Landmark,
   Laptop,
   Scale,
-  TrendingUp,
 } from 'lucide-react';
 import { PRACTICE_AREAS } from '../data/firmData';
 
 const CATEGORY_FILTERS = [
-  { id: 'all', label: 'All Practice Areas (9)' },
+  { id: 'all', label: 'All Practice Areas (7)' },
   { id: 'tax', label: 'Direct Tax & Litigation' },
   { id: 'gst', label: 'GST & ITC' },
   { id: 'audit', label: 'Audits & Assurance' },
   { id: 'corporate', label: 'MCA & Trusts' },
-  { id: 'advisory', label: 'Virtual CFO & Digital' },
-  { id: 'nri', label: 'NRI & FEMA' },
+  { id: 'advisory', label: 'Digital Accounting' },
 ];
 
 const ICON_MAP = {
@@ -27,8 +24,6 @@ const ICON_MAP = {
   'gst-compliance': Landmark,
   'auditing-assurance': FileCheck2,
   'corporate-mca': Building2,
-  'virtual-cfo': TrendingUp,
-  'nri-taxation': Globe2,
   'tax-litigation': Scale,
   'ngo-trust': BriefcaseBusiness,
   'digital-accounting': Laptop,
@@ -50,8 +45,8 @@ export default function PracticeSection({ selectedCategory, onSelectCategory }) 
           </span>
           <h2 className="section-title">Comprehensive Chartered Accountancy Services</h2>
           <p className="section-lead">
-            Nine specialized verticals covering Direct Taxation, GST Reconciliations, Statutory
-            Assurance, Corporate &amp; NGO Governance, NRI Certification, and Virtual CFO Advisory.
+            Seven specialized verticals covering Direct Taxation, GST Reconciliations, Statutory
+            Assurance, Corporate &amp; NGO Governance, and Digital Accounting Frameworks.
           </p>
         </div>
 

@@ -20,8 +20,8 @@ export default function WorkflowAndFaqSection({ showProcessTabs = false, showFaq
             </span>
             <h2 className="section-title">Our 4-Step Professional Engagement Workflow</h2>
             <p className="section-lead">
-              A structured, transparent methodology from confidential assessment through mandatory
-              UDIN-verified delivery and ongoing compliance monitoring.
+              A structured, transparent methodology from confidential assessment through
+              partner-reviewed delivery and ongoing compliance monitoring.
             </p>
           </div>
 
@@ -86,8 +86,8 @@ export default function WorkflowAndFaqSection({ showProcessTabs = false, showFaq
               </span>
               <h2 className="section-title">Frequently Asked Questions</h2>
               <p className="section-lead">
-                Common questions on GSTR-2B Input Tax Credit, mandatory UDIN verification, tax
-                regime selection, and remote advisory.
+                Common questions on GSTR-2B Input Tax Credit, tax regime selection, and remote
+                advisory.
               </p>
             </div>
 

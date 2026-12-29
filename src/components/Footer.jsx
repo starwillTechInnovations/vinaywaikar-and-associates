@@ -19,10 +19,10 @@ export default function Footer({ onNavigate, onSelectServiceCategory }) {
             </h2>
             <p style={{ fontSize: '0.825rem', color: '#cfe0f5', marginBottom: '0.6rem' }}>
               {FIRM_INFO.tagline}. Institutional-grade Direct Tax, GST, Statutory Audits, Corporate
-              MCA Filings, NRI Certification, and Virtual CFO Advisory.
+              MCA Filings, and Digital Accounting Advisory.
             </p>
             <p style={{ fontSize: '0.76rem', color: 'var(--green-300)', fontWeight: 600 }}>
-              ICAI Registered • Peer-Reviewed Standards • Mandatory UDIN Verified
+              ICAI Registered • Peer-Reviewed Standards
             </p>
           </div>
 
@@ -60,11 +60,6 @@ export default function Footer({ onNavigate, onSelectServiceCategory }) {
               <li>
                 <a href="/tax-calendar" onClick={(e) => go(e, '/tax-calendar')}>
                   Statutory Tax Calendar 2025
-                </a>
-              </li>
-              <li>
-                <a href="/careers" onClick={(e) => go(e, '/careers')}>
-                  Careers &amp; Articleship
                 </a>
               </li>
               <li>
@@ -106,8 +101,7 @@ export default function Footer({ onNavigate, onSelectServiceCategory }) {
             &copy; {year} {FIRM_INFO.name}. All rights reserved.
           </span>
           <span>
-            Governed by ICAI Code of Ethics &amp; Chartered Accountants Act, 1949 • Mandatory UDIN
-            Verified
+            Governed by ICAI Code of Ethics &amp; Chartered Accountants Act, 1949
           </span>
         </div>
       </div>

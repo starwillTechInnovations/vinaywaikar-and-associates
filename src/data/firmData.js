@@ -32,25 +32,23 @@ export const NAV_LINKS = [
       { label: 'GST & Reconciliations', path: '/services', category: 'gst' },
       { label: 'Statutory & Internal Audits', path: '/services', category: 'audit' },
       { label: 'Corporate & MCA Filings', path: '/services', category: 'corporate' },
-      { label: 'Virtual CFO & Digital MIS', path: '/services', category: 'advisory' },
-      { label: 'NRI Tax & Form 15CA/15CB', path: '/services', category: 'nri' },
+      { label: 'Digital Accounting & MIS', path: '/services', category: 'advisory' },
     ],
   },
   { label: 'Tax Tools', path: '/tax-tools' },
-  { label: 'Careers', path: '/careers' },
   { label: 'Contact', path: '/contact' },
 ];
 
 export const HERO_HIGHLIGHTS = [
   {
     label: 'Practice Verticals',
-    value: '9+',
-    detail: 'Tax, Audit, GST, MCA & Virtual CFO',
+    value: '7+',
+    detail: 'Tax, Audit, GST, MCA & Advisory',
   },
   {
-    label: 'UDIN Assurance',
+    label: 'Compliance Focus',
     value: '100%',
-    detail: 'Every statutory certificate verified',
+    detail: 'Accurate & timely statutory filings',
   },
   {
     label: 'Advisory Reach',
@@ -91,7 +89,7 @@ export const PRACTICE_AREAS = [
     category: 'audit',
     title: 'Statutory & Internal Audits',
     summary:
-      'Independent assurance services backed by mandatory UDIN generation, CARO verification, and Internal Financial Controls (IFC) reviews.',
+      'Independent assurance services backed by thorough verification, CARO checks, and Internal Financial Controls (IFC) reviews.',
     points: [
       'Statutory Audits under the Companies Act, 2013',
       'Tax Audits u/s 44AB of the Income Tax Act, 1961',
@@ -110,32 +108,6 @@ export const PRACTICE_AREAS = [
       'Annual ROC filings (AOC-4, MGT-7, DPT-3) & event-based forms',
       'Director KYC (DIR-3 KYC), DIN & statutory register maintenance',
       'Share capital restructuring, ESOP compliance & secretarial support',
-    ],
-  },
-  {
-    id: 'virtual-cfo',
-    category: 'advisory',
-    title: 'Virtual CFO Advisory & Digital MIS',
-    summary:
-      'Institutional-grade fractional CFO leadership with 13-week rolling cash-flow architecture, CMA data, and board-level MIS.',
-    points: [
-      '13-week rolling cash-flow forecasting & working capital optimization',
-      'Financial modeling, budgeting & variance analysis',
-      'Monthly board-level Digital MIS dashboards & unit-economics tracking',
-      'Bank debt liaisoning, CMA data preparation & investor-ready reporting',
-    ],
-  },
-  {
-    id: 'nri-taxation',
-    category: 'nri',
-    title: 'NRI Taxation & Cross-Border Certification',
-    summary:
-      'Seamless compliance for Non-Resident Indians covering residential status, DTAA relief, and global remittances.',
-    points: [
-      'Form 15CA & CA-certified Form 15CB for foreign remittances',
-      'Double Taxation Avoidance Agreement (DTAA) treaty advisory',
-      'NRI property sale TDS compliance & lower deduction certificates',
-      'NRE / NRO repatriation & foreign asset disclosure (Schedule FA)',
     ],
   },
   {
@@ -256,11 +228,6 @@ export const WHY_CHOOSE_US = [
       'Uncompromising adherence to the Institute of Chartered Accountants of India (ICAI) Code of Ethics and the Chartered Accountants Act, 1949.',
   },
   {
-    title: 'Mandatory UDIN Verified',
-    description:
-      'All statutory audit reports, balance sheet certifications, and Form 15CB filings carry a tamper-proof Unique Document Identification Number (UDIN).',
-  },
-  {
     title: '100% Confidential Data Pipelines',
     description:
       'Protected with SSL-encrypted digital document sharing and strict client-confidentiality protocols ensuring complete financial data security.',
@@ -290,7 +257,7 @@ export const ENGAGEMENT_WORKFLOW = [
     step: '04',
     title: 'Delivery & Continuous Monitoring',
     description:
-      'Finalizing reports and filings with mandatory UDIN generation, backed by ongoing statutory compliance tracking.',
+      'Finalizing reports and filings with thorough partner review, backed by ongoing statutory compliance tracking.',
   },
 ];
 
@@ -313,7 +280,7 @@ export const SERVICE_PROCESSES = [
       'Audit Planning & Risk Assessment: Setting materiality thresholds and evaluating internal financial controls (IFC).',
       'Substantive Testing & Sampling: Verifying vouchers, statutory registers, fixed assets, and ledger scrutiny.',
       'Statutory Compliance & CARO Verification: Checking Companies Act, Income Tax u/s 44AB, and CARO applicability.',
-      'Drafting Independent Auditor’s Report: Issuing peer-reviewed opinions with mandatory UDIN generation.',
+      'Drafting Independent Auditor’s Report: Issuing thoroughly reviewed statutory and tax audit reports.',
       'Management Letters & Recommendations: Delivering actionable control improvements for leadership.',
     ],
   },
@@ -346,16 +313,12 @@ export const FAQ_ITEMS = [
     a: 'Under Section 16(2)(aa) of the CGST Act, Input Tax Credit (ITC) cannot be claimed unless the invoice reflects in your GSTR-2B statement. Our monthly GSTR-2B vs. Purchase Register reconciliation flags missing vendor invoices early so your team can follow up before the filing cutoff.',
   },
   {
-    q: 'Why is UDIN mandatory on audit reports and CA certificates?',
-    a: 'The Institute of Chartered Accountants of India (ICAI) mandates a Unique Document Identification Number (UDIN) on every audit report, tax audit (Form 3CD), Form 15CB, and financial certificate issued by a practicing CA to prevent forgery and verify authenticity on the ICAI portal.',
-  },
-  {
     q: 'How do I choose between the Old and New Income Tax Regime?',
     a: 'The optimal regime depends on your gross income and eligible Chapter VI-A / HRA deductions (such as Section 80C, 80D, home loan interest, and NPS). Use our interactive Old vs. New Tax Regime Calculator under Tax Tools or book a review for a tailored computation.',
   },
   {
     q: 'Can consultations and document sharing be done remotely outside Kharda?',
-    a: 'Yes. While our office is at Swarajya Complex, Bhoom Road, Kharda, we serve businesses, startups, and NRIs across Maharashtra and pan-India via telephone discussions, Google Meet / Zoom sessions, and SSL-encrypted digital document workflows.',
+    a: 'Yes. While our office is at Swarajya Complex, Bhoom Road, Kharda, we serve businesses, startups, and individuals across Maharashtra and pan-India via telephone discussions, Google Meet / Zoom sessions, and SSL-encrypted digital document workflows.',
   },
 ];
 
@@ -381,8 +344,8 @@ export const TAX_CALENDAR_ITEMS = [
   {
     category: 'TDS / TCS',
     dueDate: '31 Jul / 31 Oct / 31 Jan / 31 May',
-    title: 'Quarterly TDS Returns (24Q, 26Q, 27Q)',
-    detail: 'Quarterly statements for salary, non-salary domestic, and NRI payments.',
+    title: 'Quarterly TDS Returns (24Q, 26Q)',
+    detail: 'Quarterly statements for salary and non-salary domestic payments.',
   },
   {
     category: 'Income Tax',
@@ -425,7 +388,7 @@ export const CORE_VALUES = [
   {
     label: '02',
     title: 'Commercial Clarity',
-    text: 'Translating dense tax statutes into clear financial choices for founders, CFOs, and families.',
+    text: 'Translating dense tax statutes into clear financial choices for founders, business owners, and families.',
   },
   {
     label: '03',
@@ -454,6 +417,6 @@ export const CAREER_OPENINGS = [
     type: 'Full-Time • Advisory & Assurance',
     location: 'Kharda Office',
     summary:
-      'Lead client engagements in Direct Tax litigation, Virtual CFO MIS reporting, Statutory Audits, and FEMA/NRI Form 15CA/15CB certifications.',
+      'Lead client engagements in Direct Tax litigation, Digital MIS reporting, and Statutory Audits.',
   },
 ];

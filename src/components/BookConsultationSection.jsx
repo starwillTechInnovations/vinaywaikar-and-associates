@@ -3,7 +3,7 @@ import { Calendar, CheckCircle2, Clock, Mail, MapPin, Phone, ShieldCheck, Video 
 import { FIRM_INFO, PRACTICE_AREAS } from '../data/firmData';
 
 const ENTITY_TYPES = [
-  'Individual / Salaried / NRI',
+  'Individual / Salaried',
   'Proprietorship / MSME',
   'Private Limited / OPC',
   'Partnership / LLP',
@@ -151,7 +151,7 @@ export default function BookConsultationSection() {
             <div className="contact-detail-row">
               <ShieldCheck size={18} className="contact-detail-icon" aria-hidden="true" />
               <div>
-                <strong>ICAI Confidentiality &amp; UDIN</strong>
+                <strong>ICAI Confidentiality Standards</strong>
                 <p style={{ color: '#dbe8f8' }}>
                   All shared financial statements, notices, and tax records remain strictly
                   confidential under the CA Act, 1949.

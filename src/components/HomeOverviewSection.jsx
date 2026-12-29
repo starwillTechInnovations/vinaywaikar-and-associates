@@ -1,18 +1,18 @@
-import { ArrowRight, Briefcase, Calculator, CalendarCheck, FileCheck2, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Calculator, CalendarCheck, FileCheck2, ShieldCheck } from 'lucide-react';
 
 const DESTINATIONS = [
   {
     path: '/services',
     icon: FileCheck2,
-    title: '9 Core Practice Verticals',
-    desc: 'Direct Tax, GST Reconciliations, Statutory Audits, MCA Filings, Virtual CFO & NRI Form 15CA/15CB.',
+    title: '7 Core Practice Verticals',
+    desc: 'Direct Tax, GST Reconciliations, Statutory Audits, MCA Filings, NGO Compliance & Digital Accounting.',
     cta: 'View All Services',
   },
   {
     path: '/about',
     icon: ShieldCheck,
     title: 'About Us & Industries Served',
-    desc: 'Peer-reviewed CA standards, UDIN assurance, and sector expertise across Manufacturing, IT, Real Estate & Healthcare.',
+    desc: 'Peer-reviewed standards, zero-penalty focus, and sector expertise across Manufacturing, IT, Real Estate & Healthcare.',
     cta: 'Explore Firm Profile',
   },
   {
@@ -28,13 +28,6 @@ const DESTINATIONS = [
     title: 'Statutory Tax Calendar 2025',
     desc: 'Monthly, quarterly, and annual due dates for GST, Income Tax, Advance Tax, TDS/TCS, and ROC filings.',
     cta: 'Check Deadlines',
-  },
-  {
-    path: '/careers',
-    icon: Briefcase,
-    title: 'Careers & Articleship',
-    desc: 'Openings for CA Articleship Trainees, Semi-Qualified Audit Executives, and Qualified Chartered Accountants.',
-    cta: 'View Openings',
   },
 ];
 

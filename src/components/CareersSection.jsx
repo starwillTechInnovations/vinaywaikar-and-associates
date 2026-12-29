@@ -101,7 +101,7 @@ export default function CareersSection() {
           <h2 className="section-title">Build Your Practice with {FIRM_INFO.name}</h2>
           <p className="section-lead">
             Gain structured exposure across Statutory Audits, Income Tax Litigation, GST
-            Reconciliations, Corporate MCA Governance, and Virtual CFO mandates.
+            Reconciliations, Corporate MCA Governance, and Digital Accounting mandates.
           </p>
         </div>
 

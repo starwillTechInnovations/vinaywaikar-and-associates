@@ -10,10 +10,10 @@ export default function AboutAndWhySection() {
             <span className="eyebrow-dot" aria-hidden="true" />
             <span>Why Forward-Thinking Businesses Choose Us</span>
           </span>
-          <h2 className="section-title">Precision, Zero-Penalty Focus &amp; UDIN Assurance</h2>
+          <h2 className="section-title">Precision, Integrity &amp; Zero-Penalty Focus</h2>
           <p className="section-lead">
             Every engagement at {FIRM_INFO.name} is executed with strict adherence to ICAI
-            standards, mandatory UDIN validation, and confidential client-data protection.
+            standards, accurate statutory filings, and confidential client-data protection.
           </p>
         </div>
 
