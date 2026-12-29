@@ -44,9 +44,9 @@ export default function HeroSection({ onNavigate }) {
 
           <div className="hero-copy">
             <p>
-              <strong>{FIRM_INFO.name}</strong> is a premier CA Firm in Pune providing
-              institutional-grade <strong>Audit Services</strong>, expert guidance as your trusted{' '}
-              <strong>Tax Consultant</strong> and certified <strong>GST Consultant</strong>,
+              <strong>{FIRM_INFO.name}</strong> is a premier Tax, Audit &amp; Advisory firm in Kharda
+              providing institutional-grade <strong>Audit Services</strong>, expert guidance as your
+              trusted <strong>Tax Consultant</strong> and certified <strong>GST Consultant</strong>,
               alongside comprehensive corporate <strong>Accounting &amp; Virtual CFO Services</strong>.
             </p>
             <p>

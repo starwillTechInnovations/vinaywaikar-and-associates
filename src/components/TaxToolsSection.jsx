@@ -479,7 +479,7 @@ export default function TaxToolsSection() {
                       checked={isMetro === 'non-metro'}
                       onChange={() => setIsMetro('non-metro')}
                     />
-                    <span>Non-Metro (Pune &amp; Other Cities — 40%)</span>
+                    <span>Non-Metro (All Other Cities &amp; Towns — 40%)</span>
                   </label>
                 </fieldset>
               </div>

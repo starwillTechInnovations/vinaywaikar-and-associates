@@ -77,7 +77,7 @@ export default function App() {
               selectedCategory={selectedServiceCategory}
               onSelectCategory={setSelectedServiceCategory}
             />
-            <AboutAndWhySection showAboutDetails={false} />
+            <AboutAndWhySection />
             <WorkflowAndFaqSection showProcessTabs={false} showFaq={true} />
             <IndustriesSection />
             <HomeOverviewSection onNavigate={navigateTo} />
@@ -89,9 +89,9 @@ export default function App() {
             <PageBanner
               eyebrow="About The Practice"
               title="Institutional Rigor, ICAI Ethics & Sector Depth"
-              lead={`Led by ${FIRM_INFO.founder} (${FIRM_INFO.qualifications}), bridging statutory complexity and commercial clarity for startups, MSMEs, enterprises, NGOs, and NRIs.`}
+              lead="Bridging statutory complexity and commercial clarity for startups, MSMEs, enterprises, NGOs, and NRIs."
             />
-            <AboutAndWhySection showAboutDetails={true} />
+            <AboutAndWhySection />
             <IndustriesSection />
             <WorkflowAndFaqSection showProcessTabs={false} showFaq={true} />
           </>
@@ -149,7 +149,7 @@ export default function App() {
           <>
             <PageBanner
               eyebrow="Get In Touch"
-              title="Contact Our Pune Advisory Office"
+              title="Contact Our Kharda Advisory Office"
               lead="Reach our Chartered Accountancy desk in-person, by phone, or through secure virtual sessions."
             />
             <ContactSection />

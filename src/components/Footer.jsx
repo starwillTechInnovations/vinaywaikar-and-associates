@@ -83,7 +83,11 @@ export default function Footer({ onNavigate, onSelectServiceCategory }) {
           <div>
             <h3 className="footer-heading">Office &amp; Direct Desk</h3>
             <ul className="footer-links">
-              <li>{FIRM_INFO.address}</li>
+              <li>
+                <a href={FIRM_INFO.mapUrl} target="_blank" rel="noopener noreferrer">
+                  {FIRM_INFO.address}
+                </a>
+              </li>
               <li>
                 <a href={FIRM_INFO.phoneHref} className="tabular-nums">
                   {FIRM_INFO.phone}

@@ -142,7 +142,7 @@ export default function BookConsultationSection() {
               <div>
                 <strong>Flexible Consultation Modes</strong>
                 <p style={{ color: '#dbe8f8' }}>
-                  Meet in-person at our Erandwane, Pune office or connect via Telephone / Google
+                  Meet in-person at our Kharda office or connect via Telephone / Google
                   Meet / Zoom.
                 </p>
               </div>
@@ -162,8 +162,18 @@ export default function BookConsultationSection() {
             <div className="contact-detail-row">
               <MapPin size={18} className="contact-detail-icon" aria-hidden="true" />
               <div>
-                <strong>Pune Office</strong>
+                <strong>Office Address</strong>
                 <p style={{ color: '#dbe8f8' }}>{FIRM_INFO.address}</p>
+                <p style={{ marginTop: '0.3rem', fontSize: '0.825rem' }}>
+                  <a
+                    href={FIRM_INFO.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: 'var(--green-300)', fontWeight: 600 }}
+                  >
+                    View on Google Maps &rarr;
+                  </a>
+                </p>
               </div>
             </div>
 

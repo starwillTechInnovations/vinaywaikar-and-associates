@@ -1,9 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import {
   Calendar,
-  CalendarCheck,
   ChevronDown,
-  Clock,
   Mail,
   MapPin,
   Menu,
@@ -218,14 +216,15 @@ export default function Navbar({ currentPath = '/', onNavigate, onSelectServiceC
       <div className="top-utility-bar">
         <div className="container top-utility-inner">
           <div className="top-utility-group">
-            <span className="top-utility-item">
+            <a
+              className="top-utility-item"
+              href={FIRM_INFO.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <MapPin size={13} aria-hidden="true" />
               <span>Office: {FIRM_INFO.cityShort}</span>
-            </span>
-            <span className="top-utility-item">
-              <Clock size={13} aria-hidden="true" />
-              <span>{FIRM_INFO.hours}</span>
-            </span>
+            </a>
             <a className="top-utility-item" href={FIRM_INFO.phoneHref}>
               <Phone size={13} aria-hidden="true" />
               <span className="tabular-nums">{FIRM_INFO.phone}</span>
@@ -237,14 +236,6 @@ export default function Navbar({ currentPath = '/', onNavigate, onSelectServiceC
           </div>
 
           <div className="top-utility-actions">
-            <a
-              className="utility-pill-blue"
-              href="/tax-calendar"
-              onClick={(e) => handleRouteClick(e, '/tax-calendar')}
-            >
-              <CalendarCheck size={13} aria-hidden="true" />
-              <span>Tax Calendar 2025</span>
-            </a>
             <a
               className="utility-pill-green"
               href={FIRM_INFO.whatsappHref}

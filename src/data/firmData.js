@@ -1,16 +1,17 @@
 export const FIRM_INFO = {
   name: 'Vinay Waykar & Associates',
   shortName: 'VWA',
-  tagline: 'TAX • AUDIT • ADVISORY • PUNE',
+  tagline: 'TAX • AUDIT • ADVISORY • KHARDA',
   badge: 'TAX • AUDIT • ADVISORY',
   founder: 'CA Vinay Waykar',
   qualifications: 'B.Com, FCA',
-  cityShort: 'Erandwane, Pune',
-  address: 'Office Suite, Business Plaza, Erandwane, Pune - 411004, Maharashtra, India',
-  phone: '+91 98220 00000',
-  phoneHref: 'tel:+919822000000',
-  whatsappHref: 'https://wa.me/919822000000',
-  email: 'contact@vinaywaykarassociates.com',
+  cityShort: 'Bhoom Road, Kharda',
+  address: 'Shop No 3, Swarajya Complex, Bhoom Road, Kharda',
+  mapUrl: 'https://maps.app.goo.gl/J5iqRziLLe9pQc9x7?g_st=aw',
+  phone: '+91 9975544117',
+  phoneHref: 'tel:+919975544117',
+  whatsappHref: 'https://wa.me/919975544117',
+  email: 'vinaywaykar@hotmail.com',
   hours: 'Mon - Sat: 10:00 AM - 06:30 PM',
   consultationModes: [
     'In-Person Office Visit',
@@ -353,8 +354,8 @@ export const FAQ_ITEMS = [
     a: 'The optimal regime depends on your gross income and eligible Chapter VI-A / HRA deductions (such as Section 80C, 80D, home loan interest, and NPS). Use our interactive Old vs. New Tax Regime Calculator under Tax Tools or book a review for a tailored computation.',
   },
   {
-    q: 'Can consultations and document sharing be done remotely outside Pune?',
-    a: 'Yes. While our head office is in Erandwane, Pune, we serve businesses, startups, and NRIs across Maharashtra and pan-India via telephone discussions, Google Meet / Zoom sessions, and SSL-encrypted digital document workflows.',
+    q: 'Can consultations and document sharing be done remotely outside Kharda?',
+    a: 'Yes. While our office is at Swarajya Complex, Bhoom Road, Kharda, we serve businesses, startups, and NRIs across Maharashtra and pan-India via telephone discussions, Google Meet / Zoom sessions, and SSL-encrypted digital document workflows.',
   },
 ];
 
@@ -437,21 +438,21 @@ export const CAREER_OPENINGS = [
   {
     title: 'CA Article Assistants (Articleship)',
     type: 'Full-Time • 3 Years (ICAI)',
-    location: 'Pune Office',
+    location: 'Kharda Office',
     summary:
       'Open to candidates who have cleared single or both groups of ICAI Intermediate / IPCC. Multidisciplinary exposure across statutory audits, tax audits, GST reconciliations, MCA filings, and scrutiny drafting with structured CA Final study leaves and competitive ICAI stipend.',
   },
   {
     title: 'Semi-Qualified Audit & Tax Executive',
     type: 'Full-Time',
-    location: 'Pune Office / Hybrid',
+    location: 'Kharda Office / Hybrid',
     summary:
       'Manage monthly GSTR-2B reconciliations, quarterly TDS returns, client bookkeeping in TallyPrime/Zoho Books, and corporate/individual ITR preparations.',
   },
   {
     title: 'Qualified Chartered Accountant (ACA / FCA)',
     type: 'Full-Time • Advisory & Assurance',
-    location: 'Pune Office',
+    location: 'Kharda Office',
     summary:
       'Lead client engagements in Direct Tax litigation, Virtual CFO MIS reporting, Statutory Audits, and FEMA/NRI Form 15CA/15CB certifications.',
   },

@@ -129,6 +129,16 @@ export default function ContactSection() {
               <div>
                 <strong>Head Office</strong>
                 <p style={{ color: '#dbe8f8', fontSize: '0.925rem' }}>{FIRM_INFO.address}</p>
+                <p style={{ marginTop: '0.3rem', fontSize: '0.825rem' }}>
+                  <a
+                    href={FIRM_INFO.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: 'var(--green-300)', fontWeight: 600 }}
+                  >
+                    Open Location in Google Maps &rarr;
+                  </a>
+                </p>
               </div>
             </div>
 
