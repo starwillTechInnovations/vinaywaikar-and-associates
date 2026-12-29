@@ -1,8 +1,8 @@
 export const FIRM_INFO = {
   name: 'Vinay Waykar & Associates',
   shortName: 'VWA',
-  tagline: 'CHARTERED ACCOUNTANTS • PUNE',
-  badge: 'CHARTERED ACCOUNTANTS | TAX • AUDIT • ADVISORY',
+  tagline: 'TAX • AUDIT • ADVISORY • PUNE',
+  badge: 'TAX • AUDIT • ADVISORY',
   founder: 'CA Vinay Waykar',
   qualifications: 'B.Com, FCA',
   cityShort: 'Erandwane, Pune',

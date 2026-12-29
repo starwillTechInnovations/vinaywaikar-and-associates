@@ -31,8 +31,7 @@ export default function HeroSection({ onNavigate }) {
         <div>
           <span className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
-            <span>CHARTERED ACCOUNTANTS</span>
-            <span className="eyebrow-accent">• TAX • AUDIT • ADVISORY</span>
+            <span className="eyebrow-accent">TAX • AUDIT • ADVISORY</span>
           </span>
 
           <h1 id="main-heading" tabIndex={-1} className="hero-title">
